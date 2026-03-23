@@ -1,9 +1,0 @@
-com\example\controller\StartController.class
-com\example\controller\InstructionsController.class
-com\example\model\GameModel.class
-com\example\utils\FormatValidator.class
-com\example\controller\GameController.class
-com\example\view\ViewManager.class
-module-info.class
-com\example\App.class
-com\example\utils\AccentUtils.class
