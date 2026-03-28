@@ -5,47 +5,49 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER"
-      spacing="18.0"
+<VBox alignment="TOP_CENTER"
+      spacing="20.0"
       xmlns:fx="http://javafx.com/fxml"
       fx:controller="com.example.controller.InstructionsController"
       styleClass="modal-container">
 
     <padding>
-        <Insets top="28" right="28" bottom="28" left="28"/>
+        <Insets top="30" right="34" bottom="30" left="34"/>
     </padding>
 
     <Label text="COMO JUGAR" styleClass="modal-title"/>
 
-    <Label wrapText="true"
-           maxWidth="470"
-           styleClass="modal-text"
-           text="Una persona ingresa una palabra secreta y la otra debe descubrirla letra por letra." />
+    <VBox alignment="TOP_LEFT" spacing="14" maxWidth="660">
+        <Label wrapText="true"
+               maxWidth="660"
+               styleClass="modal-text-left"
+               text="1. Una persona ingresa una palabra secreta y la otra debe descubrirla letra por letra." />
 
-    <Label wrapText="true"
-           maxWidth="470"
-           styleClass="modal-text"
-           text="La palabra debe tener entre 6 y 12 letras, sin espacios, y solo puede contener letras del alfabeto espanol, incluyendo la n y vocales con tilde." />
+        <Label wrapText="true"
+               maxWidth="660"
+               styleClass="modal-text-left"
+               text="2. La palabra debe tener entre 6 y 12 letras, sin espacios, y solo puede contener letras del alfabeto español, incluyendo la ñ y vocales con tilde." />
 
-    <Label wrapText="true"
-           maxWidth="470"
-           styleClass="modal-text"
-           text="Cada casilla corresponde a una letra. Si escribes una letra incorrecta, el sol se eclipsa un 20 por ciento." />
+        <Label wrapText="true"
+               maxWidth="660"
+               styleClass="modal-text-left"
+               text="3. Cada casilla corresponde a una letra. Si escribes una letra incorrecta, el sol se eclipsa un 20 por ciento." />
 
-    <Label wrapText="true"
-           maxWidth="470"
-           styleClass="modal-text"
-           text="Tienes maximo 5 errores antes de perder la partida." />
+        <Label wrapText="true"
+               maxWidth="660"
+               styleClass="modal-text-left"
+               text="4. Tienes maximo 5 errores antes de perder la partida." />
 
-    <Label wrapText="true"
-           maxWidth="470"
-           styleClass="modal-text"
-           text="Puedes usar hasta 3 ayudas. Cada ayuda revela automaticamente una letra pendiente." />
+        <Label wrapText="true"
+               maxWidth="660"
+               styleClass="modal-text-left"
+               text="5. Puedes usar hasta 3 ayudas. Cada ayuda revela automaticamente una letra pendiente." />
 
-    <Label wrapText="true"
-           maxWidth="470"
-           styleClass="modal-text"
-           text="Ganas si completas toda la palabra antes de que el sol quede totalmente eclipsado." />
+        <Label wrapText="true"
+               maxWidth="660"
+               styleClass="modal-text-left"
+               text="6. Ganas si completas toda la palabra antes de que el sol quede totalmente eclipsado." />
+    </VBox>
 
     <Button fx:id="closeButton"
             text="Cerrar"

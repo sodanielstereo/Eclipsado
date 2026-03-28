@@ -7,6 +7,14 @@ import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
 
+/**
+ * Controller for the start screen.
+ * It validates the secret word entered by the user and
+ * opens the game view when the input is valid.
+ *
+ * @author Daniel Vallejo
+ * @author Kevin Muñoz
+ */
 public class StartController {
 
     @FXML
@@ -15,6 +23,10 @@ public class StartController {
     @FXML
     private Label messageLabel;
 
+    /**
+     * Validates the entered secret word and starts the game if valid.
+     * This method is triggered both by the start button and the Enter key.
+     */
     @FXML
     public void onStartClick() {
         String word = wordField.getText();
@@ -32,6 +44,9 @@ public class StartController {
         }
     }
 
+    /**
+     * Opens the instructions modal window.
+     */
     @FXML
     public void onInstructionsClick() {
         try {

@@ -3,12 +3,10 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.control.ProgressBar?>
 <?import javafx.scene.layout.HBox?>
-<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.shape.Circle?>
-<?import javafx.scene.shape.Rectangle?>
 
 <VBox alignment="CENTER" spacing="20.0"
       xmlns:fx="http://javafx.com/fxml"
@@ -27,12 +25,10 @@
     <Label fx:id="helpLabel" styleClass="info-label"/>
     <Label fx:id="errorLabel" styleClass="info-label"/>
 
-    <StackPane prefWidth="180" prefHeight="180">
-        <Circle radius="80" styleClass="sun-circle"/>
-        <Rectangle fx:id="eclipseMask" width="0" height="160" styleClass="eclipse-mask"/>
-    </StackPane>
-
-    <ProgressBar fx:id="sunProgressBar" prefWidth="260"/>
+    <Pane fx:id="sunPane" prefWidth="180" prefHeight="180" maxWidth="180" maxHeight="180">
+        <Circle fx:id="sunCircle" centerX="90" centerY="90" radius="80" styleClass="sun-circle"/>
+        <Circle fx:id="eclipseShadow" centerX="260" centerY="90" radius="80" styleClass="eclipse-shadow"/>
+    </Pane>
 
     <Label fx:id="statusLabel" styleClass="message-label"/>
 </VBox>
